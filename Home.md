@@ -6,6 +6,6 @@ To have scripts autoload simply place them in these folders:
 
 ###Commands
 For managing scripts the plugin uses the standard ```load```, ```unload```, and ```reload``` commands.
-You must include **.js** in the filename or else it will be ignored.
+For loading it must have *.js* in the filename or else it will be ignored.
 
 The ```js``` command is used for running code directly, this can be useful for testing. It will directly print what functions return in the chat.
