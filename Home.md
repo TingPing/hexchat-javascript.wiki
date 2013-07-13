@@ -1,3 +1,4 @@
+##Usage
 ###Autoloading
 To have scripts autoload simply place them in these folders:
 - Windows: ```%APPDATA%\HexChat\addons```
