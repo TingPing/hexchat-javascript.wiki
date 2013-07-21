@@ -1,3 +1,3 @@
 - [Usage](https://github.com/TingPing/hexchat-javascript/wiki)
 - [Examples](https://github.com/TingPing/hexchat-javascript/tree/master/examples)
-- [API](https://github.com/TingPing/hexchat-javascript/wiki/API)
+- [API](https://hexchat.readthedocs.org/en/latest/script_javascript.html)
