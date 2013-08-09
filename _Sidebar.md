@@ -1,3 +1,4 @@
 - [Usage](https://github.com/TingPing/hexchat-javascript/wiki)
+- [Windows](https://github.com/TingPing/hexchat-javascript/wiki/Javascript-on-Windows)
 - [Examples](https://github.com/TingPing/hexchat-javascript/tree/master/examples)
 - [API](https://hexchat.readthedocs.org/en/latest/script_javascript.html)
