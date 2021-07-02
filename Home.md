@@ -1,12 +1,12 @@
-##Usage
+## Usage
 
-###Autoloading
+### Autoloading
 
 To have scripts autoload simply place them in these folders:
 - Windows: ```%APPDATA%\HexChat\addons```
 - Unix: ```~/.config/hexchat/addons```
 
-###Commands
+### Commands
 
 For managing scripts the plugin uses the standard ```load```, ```unload```, and ```reload``` commands.
 For loading it must have *.js* in the filename or else it will be ignored.
